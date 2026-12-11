@@ -2,7 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:22c55e&height=200&section=header&text=ABDUQODIR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Abduqodir" width="100%"/>
 
-### Senior Software Developer · Python & Backend
+# Hi, I’m Abduqodir 👋
+
+**Senior Software Developer · Python & Backend**
 
 Building useful bots, tools, and software for the web.
 
@@ -13,6 +15,8 @@ Building useful bots, tools, and software for the web.
 ---
 
 ### Languages & tools
+
+Python · JavaScript · TypeScript · Java · C# · C · C++ · Go · Rust
 
 <img src="https://skillicons.dev/icons?i=python,django,postgres,js,ts,java,cs,c,cpp,go,rust,git,github&perline=7" alt="Languages and tools" />
 
